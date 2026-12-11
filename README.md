@@ -25,7 +25,7 @@ horário de funcionamento (com indicação de aberto ou fechado), trabalhos real
 localização e um botão de contato direto pelo WhatsApp.
 `HTML` `CSS`
 
-### 🚦 [Revisor de Segurança](link-do-repositorio-da-skill)
+### 🚦 [Revisor de Segurança](https://github.com/Brx-coder/revisor-seguranca)
 Skill para o Claude que revisa a segurança do seu código e mostra o resultado em
 formato de semáforo: 🔴 falha, 🟡 ponto de atenção, 🟢 tudo certo.
 Depois da revisão, e só se o usuário aceitar, ela guia as correções no código.
@@ -44,4 +44,4 @@ Depois da revisão, e só se o usuário aceitar, ela guia as correções no cód
 
 ## 📫 Contato
 
-[LinkedIn](cole-aqui-o-link-do-seu-linkedin)
+[LinkedIn](www.linkedin.com/in/arthur-de-brito-santos-souza-672489351)
