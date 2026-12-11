@@ -44,4 +44,4 @@ Depois da revisão, e só se o usuário aceitar, ela guia as correções no cód
 
 ## 📫 Contato
 
-[LinkedIn](www.linkedin.com/in/arthur-de-brito-santos-souza-672489351)
+[LinkedIn](https://www.linkedin.com/in/arthur-de-brito-santos-souza-672489351)
